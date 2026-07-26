@@ -1,0 +1,728 @@
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap');
+
+    /* ── Reset & base ───────────────────────────────────── */
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html, body, [class*="css"] {
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif !important;
+    }
+
+    /* ── Background ─────────────────────────────────────── */
+    .stApp {
+        background: #f8f6f0 !important;
+        background-image:
+            radial-gradient(ellipse 80% 50% at 20% -10%, rgba(229,161,0,0.08) 0%, transparent 60%),
+            radial-gradient(ellipse 60% 40% at 80% 110%, rgba(255,140,66,0.07) 0%, transparent 60%) !important;
+        min-height: 100vh;
+    }
+
+    /* ── Scrollbar ───────────────────────────────────────── */
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
+    ::-webkit-scrollbar-track { background: #f0ede6; border-radius: 10px; }
+    ::-webkit-scrollbar-thumb { background: #d4a843; border-radius: 10px; }
+
+    /* ── Streamlit chrome ────────────────────────────────── */
+    #MainMenu, footer, header { visibility: hidden !important; }
+    .block-container {
+        padding-top: 1.5rem !important;
+        padding-bottom: 3rem !important;
+        max-width: 1280px !important;
+    }
+
+    /* ── Typography ──────────────────────────────────────── */
+    .stMarkdown h1, .stMarkdown h2, .stMarkdown h3,
+    h1, h2, h3, h4, p, label, span, div { color: #1a1714 !important; }
+    .stCaption, .stCaption * { color: #7a7268 !important; font-size: 0.82rem !important; }
+
+    /* ── Particles ───────────────────────────────────────── */
+    .particles {
+        position: fixed; top: 0; left: 0;
+        width: 100%; height: 100%;
+        z-index: 0; pointer-events: none; overflow: hidden;
+    }
+    .particle {
+        position: absolute;
+        border-radius: 50%;
+        animation: floatUp linear infinite;
+        opacity: 0;
+    }
+    .particle:nth-child(1) { width:5px; height:5px; left:10%; background:#E5A100; animation-duration:14s; animation-delay:0s; }
+    .particle:nth-child(2) { width:4px; height:4px; left:28%; background:#FF8C42; animation-duration:18s; animation-delay:3s; }
+    .particle:nth-child(3) { width:6px; height:6px; left:52%; background:#E5A100; animation-duration:12s; animation-delay:6s; }
+    .particle:nth-child(4) { width:3px; height:3px; left:71%; background:#FF8C42; animation-duration:16s; animation-delay:9s; }
+    .particle:nth-child(5) { width:5px; height:5px; left:88%; background:#d4a843; animation-duration:20s; animation-delay:1s; }
+    @keyframes floatUp {
+        0%   { transform: translateY(100vh) scale(0); opacity: 0; }
+        8%   { opacity: 0.35; }
+        92%  { opacity: 0.35; }
+        100% { transform: translateY(-8vh) scale(1.2); opacity: 0; }
+    }
+
+    /* ── Header ──────────────────────────────────────────── */
+    .ls-header {
+        background: linear-gradient(135deg, #fffef8 0%, #fff9ed 100%);
+        border: 1px solid rgba(229,161,0,0.18);
+        border-radius: 24px;
+        padding: 2.2rem 2rem 1.8rem;
+        text-align: center;
+        position: relative;
+        overflow: hidden;
+        margin-bottom: 1.8rem;
+        box-shadow: 0 4px 40px rgba(229,161,0,0.08), 0 1px 0 rgba(255,255,255,0.9) inset;
+        animation: fadeDown 0.7s cubic-bezier(.22,1,.36,1) both;
+    }
+    .ls-header::before {
+        content: "";
+        position: absolute; top: -60%; left: -30%;
+        width: 160%; height: 160%;
+        background: radial-gradient(ellipse 60% 50% at 50% 50%, rgba(229,161,0,0.12) 0%, transparent 70%);
+        animation: headerGlow 8s ease-in-out infinite alternate;
+        pointer-events: none;
+    }
+    @keyframes headerGlow {
+        0%   { transform: scale(1) rotate(0deg); opacity: 0.6; }
+        100% { transform: scale(1.15) rotate(8deg); opacity: 1; }
+    }
+    .ls-header h1 {
+        font-size: 2.8rem !important;
+        font-weight: 900 !important;
+        background: linear-gradient(135deg, #c88b00 0%, #E5A100 40%, #FF8C42 100%);
+        -webkit-background-clip: text !important;
+        -webkit-text-fill-color: transparent !important;
+        background-clip: text !important;
+        letter-spacing: -0.5px;
+        margin: 0 0 0.4rem !important;
+        position: relative;
+    }
+    .ls-header .tagline {
+        color: #6b6156 !important;
+        font-size: 1rem;
+        font-weight: 500;
+        letter-spacing: 0.2px;
+        -webkit-text-fill-color: #6b6156 !important;
+    }
+    .ls-header .badge-row {
+        display: flex;
+        justify-content: center;
+        gap: 8px;
+        margin-top: 0.9rem;
+        flex-wrap: wrap;
+    }
+    .ls-badge {
+        background: rgba(229,161,0,0.1);
+        border: 1px solid rgba(229,161,0,0.25);
+        color: #9a6e00 !important;
+        -webkit-text-fill-color: #9a6e00 !important;
+        font-size: 0.72rem;
+        font-weight: 600;
+        padding: 3px 10px;
+        border-radius: 20px;
+        letter-spacing: 0.3px;
+    }
+
+    /* ── Tabs ────────────────────────────────────────────── */
+    .stTabs [data-baseweb="tab-list"] {
+        gap: 4px !important;
+        justify-content: center;
+        background: rgba(255,252,242,0.95) !important;
+        border: 1px solid rgba(229,161,0,0.12) !important;
+        backdrop-filter: blur(8px);
+        padding: 6px !important;
+        border-radius: 18px !important;
+        box-shadow: 0 2px 20px rgba(0,0,0,0.05) !important;
+        margin-bottom: 1.6rem !important;
+    }
+    .stTabs [data-baseweb="tab"] {
+        background: transparent !important;
+        border-radius: 12px !important;
+        padding: 0.55rem 1.4rem !important;
+        font-weight: 600 !important;
+        font-size: 0.88rem !important;
+        color: #7a7268 !important;
+        border: none !important;
+        transition: background 0.22s cubic-bezier(.22,1,.36,1),
+                    color 0.22s cubic-bezier(.22,1,.36,1),
+                    box-shadow 0.22s cubic-bezier(.22,1,.36,1) !important;
+        will-change: background, color;
+    }
+    .stTabs [data-baseweb="tab"]:hover {
+        background: rgba(229,161,0,0.08) !important;
+        color: #c88b00 !important;
+    }
+    .stTabs [aria-selected="true"] {
+        background: linear-gradient(135deg, #E5A100, #FF8C42) !important;
+        color: #fff !important;
+        box-shadow: 0 3px 12px rgba(229,161,0,0.38) !important;
+    }
+    .stTabs [aria-selected="true"]:hover {
+        background: linear-gradient(135deg, #E5A100, #FF8C42) !important;
+        color: #fff !important;
+    }
+    .stTabs [aria-selected="true"] * { color: #fff !important; -webkit-text-fill-color: #fff !important; }
+    .stTabs [aria-selected="true"]:hover * { color: #fff !important; -webkit-text-fill-color: #fff !important; }
+    /* Tab panel content fades in on switch */
+    .stTabs [data-baseweb="tab-panel"] {
+        animation: fadeUp 0.28s cubic-bezier(.22,1,.36,1) both;
+    }
+
+    /* ── Cards ───────────────────────────────────────────── */
+    .ls-card, .verdict-card, .info-card, .tactic-card, .feed-card {
+        background: #fffdf5;
+        border: 1px solid rgba(229,161,0,0.12);
+        border-radius: 18px;
+        padding: 1.4rem 1.6rem;
+        margin: 0.75rem 0;
+        box-shadow: 0 2px 16px rgba(0,0,0,0.04), 0 1px 0 rgba(255,255,255,0.8) inset;
+        animation: fadeUp 0.45s cubic-bezier(.22,1,.36,1) both;
+        position: relative;
+        overflow: hidden;
+    }
+    .verdict-card { border-left: 4px solid #E5A100; }
+    .tactic-card  { border-left: 4px solid #FF8C42; }
+    .feed-card    { padding: 1rem 1.2rem; margin: 0.4rem 0; }
+
+    /* shimmer effect on cards — plays once on entry, then stops */
+    .ls-card::after, .verdict-card::after, .info-card::after {
+        content: "";
+        position: absolute; top: 0; left: -100%;
+        width: 60%; height: 100%;
+        background: linear-gradient(90deg, transparent, rgba(255,255,255,0.45), transparent);
+        animation: shimmer 1.5s 1 both;
+        pointer-events: none;
+    }
+    @keyframes shimmer {
+        0%   { left: -100%; }
+        50%  { left: 150%; }
+        100% { left: 150%; }
+    }
+
+    @keyframes fadeUp {
+        from { opacity: 0; transform: translateY(14px); }
+        to   { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes fadeDown {
+        from { opacity: 0; transform: translateY(-14px); }
+        to   { opacity: 1; transform: translateY(0); }
+    }
+
+    /* ── Stat cards ──────────────────────────────────────── */
+    .stat-card {
+        background: linear-gradient(145deg, #fffef8, #fff8e8);
+        border: 1px solid rgba(229,161,0,0.18);
+        border-radius: 18px;
+        padding: 1.5rem 1rem;
+        text-align: center;
+        box-shadow: 0 4px 20px rgba(229,161,0,0.08);
+        transition: transform 0.2s, box-shadow 0.2s;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 4px;
+        min-height: 110px;
+    }
+    .stat-card:hover { transform: translateY(-3px); box-shadow: 0 8px 28px rgba(229,161,0,0.14); }
+    .stat-num {
+        font-size: 3rem !important;
+        font-weight: 900 !important;
+        line-height: 1 !important;
+        margin: 0 !important;
+        background: linear-gradient(135deg, #c88b00, #FF8C42) !important;
+        -webkit-background-clip: text !important;
+        -webkit-text-fill-color: transparent !important;
+        background-clip: text !important;
+        color: transparent !important;
+        display: block;
+        width: 100%;
+        font-family: 'Inter', sans-serif !important;
+    }
+    .stat-card p {
+        font-size: 0.78rem !important;
+        font-weight: 600 !important;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+        color: #a09585 !important;
+        -webkit-text-fill-color: #a09585 !important;
+        margin: 0 !important;
+        line-height: 1.3 !important;
+    }
+
+    /* ── Overall verdict badge ───────────────────────────── */
+    .overall-badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        padding: 0.55rem 2rem;
+        border-radius: 50px;
+        font-weight: 800;
+        font-size: 1.3rem;
+        margin: 0.8rem 0 1.2rem;
+        animation: popIn 0.55s cubic-bezier(.34,1.56,.64,1) both;
+        text-transform: uppercase;
+        letter-spacing: 1.5px;
+        color: #fff !important;
+        -webkit-text-fill-color: #fff !important;
+        box-shadow: 0 6px 24px rgba(0,0,0,0.15);
+    }
+    @keyframes popIn {
+        0%   { transform: scale(0.5); opacity: 0; }
+        70%  { transform: scale(1.05); }
+        100% { transform: scale(1); opacity: 1; }
+    }
+
+    /* ── Severity pill badges ────────────────────────────── */
+    .severity-badge {
+        display: inline-block; padding: 3px 12px;
+        border-radius: 20px; font-size: 0.72rem; font-weight: 700;
+        text-transform: uppercase; letter-spacing: 0.5px;
+    }
+    .badge-true       { background: #d4f5e0; color: #1a6e3a !important; -webkit-text-fill-color: #1a6e3a !important; }
+    .badge-false      { background: #fde0e0; color: #9c1f1f !important; -webkit-text-fill-color: #9c1f1f !important; }
+    .badge-fake       { background: #fde0e0; color: #9c1f1f !important; -webkit-text-fill-color: #9c1f1f !important; }
+    .badge-scam       { background: #ffe8d6; color: #8a3a00 !important; -webkit-text-fill-color: #8a3a00 !important; }
+    .badge-manipulated{ background: #fff0c2; color: #7a5500 !important; -webkit-text-fill-color: #7a5500 !important; }
+    .badge-mixture    { background: #fff0c2; color: #7a5500 !important; -webkit-text-fill-color: #7a5500 !important; }
+
+    /* ── Buttons ─────────────────────────────────────────── */
+    .stButton > button {
+        background: linear-gradient(135deg, #E5A100 0%, #FF8C42 100%) !important;
+        color: #fff !important;
+        -webkit-text-fill-color: #fff !important;
+        border: none !important;
+        border-radius: 50px !important;
+        padding: 0.55rem 1.8rem !important;
+        font-weight: 700 !important;
+        font-size: 0.9rem !important;
+        letter-spacing: 0.3px;
+        transition: transform 0.2s, box-shadow 0.2s !important;
+        box-shadow: 0 4px 16px rgba(229,161,0,0.30) !important;
+    }
+    .stButton > button:hover {
+        transform: translateY(-2px) !important;
+        box-shadow: 0 8px 24px rgba(229,161,0,0.45) !important;
+    }
+    .stButton > button:active { transform: translateY(0px) !important; }
+
+    .stLinkButton > a {
+        background: linear-gradient(135deg, #E5A100, #FF8C42) !important;
+        color: #fff !important; -webkit-text-fill-color: #fff !important;
+        border: none !important; border-radius: 50px !important;
+        padding: 0.5rem 1.4rem !important; font-weight: 600 !important;
+        font-size: 0.85rem !important;
+        box-shadow: 0 3px 12px rgba(229,161,0,0.28) !important;
+        transition: all 0.2s !important;
+    }
+    .stLinkButton > a:hover {
+        transform: translateY(-2px) !important;
+        box-shadow: 0 6px 20px rgba(229,161,0,0.42) !important;
+    }
+
+    /* ── Download button – subtle variant ───────────────── */
+    [data-testid="stDownloadButton"] > button {
+        background: #fff !important;
+        color: #c88b00 !important;
+        -webkit-text-fill-color: #c88b00 !important;
+        border: 2px solid rgba(229,161,0,0.35) !important;
+        box-shadow: none !important;
+    }
+    [data-testid="stDownloadButton"] > button:hover {
+        background: linear-gradient(135deg,#E5A100,#FF8C42) !important;
+        color: #fff !important; -webkit-text-fill-color: #fff !important;
+        border-color: transparent !important;
+    }
+
+    /* ── Inputs ──────────────────────────────────────────── */
+    .stTextArea textarea, .stTextInput input {
+        background: #fff !important;
+        border: 1.5px solid rgba(0,0,0,0.1) !important;
+        border-radius: 14px !important;
+        color: #1a1714 !important;
+        font-family: 'Inter', sans-serif !important;
+        padding: 0.75rem 1rem !important;
+        transition: border-color 0.2s, box-shadow 0.2s !important;
+    }
+    .stTextArea textarea:focus, .stTextInput input:focus {
+        border-color: #E5A100 !important;
+        box-shadow: 0 0 0 3px rgba(229,161,0,0.15) !important;
+        outline: none !important;
+    }
+
+    /* ── Select / radio ──────────────────────────────────── */
+    .stSelectbox > div > div {
+        border-radius: 12px !important;
+        border-color: rgba(0,0,0,0.1) !important;
+        background: #fff !important;
+    }
+    .stRadio [data-testid="stMarkdownContainer"] p { font-weight: 500; }
+
+    /* ── Expanders ───────────────────────────────────────── */
+    .streamlit-expanderHeader {
+        background: #fffdf5 !important;
+        border-radius: 12px !important;
+        font-weight: 600 !important;
+        color: #1a1714 !important;
+        border: 1px solid rgba(229,161,0,0.12) !important;
+    }
+    .streamlit-expanderContent {
+        border: 1px solid rgba(229,161,0,0.08) !important;
+        border-top: none !important;
+        border-radius: 0 0 12px 12px !important;
+        background: #fffdf5 !important;
+    }
+
+    /* ── Metrics ─────────────────────────────────────────── */
+    [data-testid="stMetricValue"] {
+        color: #1a1714 !important; font-weight: 700 !important; font-size: 1.5rem !important;
+    }
+    [data-testid="stMetricLabel"] { color: #7a7268 !important; font-size: 0.78rem !important; }
+
+    /* ── Alerts & info boxes ─────────────────────────────── */
+    .stAlert {
+        border-radius: 14px !important;
+        border: none !important;
+    }
+    [data-testid="stInfoBox"]    { background: rgba(229,161,0,0.07) !important; border-left: 4px solid #E5A100 !important; }
+    [data-testid="stWarningBox"] { background: rgba(255,140,66,0.07) !important; border-left: 4px solid #FF8C42 !important; }
+    [data-testid="stErrorBox"]   { background: rgba(244,67,54,0.07)  !important; border-left: 4px solid #f44336 !important; }
+    [data-testid="stSuccessBox"] { background: rgba(76,175,80,0.07)  !important; border-left: 4px solid #4CAF50 !important; }
+
+    /* ── Spinner ─────────────────────────────────────────── */
+    .stSpinner > div { border-top-color: #E5A100 !important; }
+
+    /* ── Code blocks ─────────────────────────────────────── */
+    .stCodeBlock, code, pre {
+        font-family: 'JetBrains Mono', monospace !important;
+        background: #fff8ec !important;
+        border: 1px solid rgba(229,161,0,0.14) !important;
+        border-radius: 12px !important;
+        font-size: 0.84rem !important;
+    }
+
+    /* ── Dataframe ───────────────────────────────────────── */
+    [data-testid="stDataFrame"] { border-radius: 14px !important; overflow: hidden; }
+    [data-testid="stDataFrame"] table th {
+        background: #fff9ed !important; color: #7a7268 !important;
+        font-weight: 600 !important; font-size: 0.78rem !important; text-transform: uppercase; letter-spacing: 0.5px;
+    }
+
+    /* ── Progress bars (Streamlit native) ───────────────── */
+    .stProgress > div > div > div {
+        background: linear-gradient(90deg, #E5A100, #FF8C42) !important;
+        border-radius: 10px !important;
+        animation: progressShimmer 1.5s ease infinite;
+    }
+    @keyframes progressShimmer {
+        0%   { filter: brightness(1); }
+        50%  { filter: brightness(1.2); }
+        100% { filter: brightness(1); }
+    }
+
+    /* ── Loading step list ───────────────────────────────── */
+    .ls-steps { list-style: none; padding: 0; margin: 0.5rem 0; }
+    .ls-step  {
+        display: flex; align-items: center; gap: 10px;
+        padding: 8px 12px; border-radius: 10px; margin: 4px 0;
+        font-size: 0.88rem; font-weight: 500; transition: all 0.3s;
+    }
+    .ls-step.done    { background: rgba(76,175,80,0.08);  color: #2e7d32 !important; -webkit-text-fill-color: #2e7d32 !important; }
+    .ls-step.running { background: rgba(229,161,0,0.1);   color: #8a5f00 !important; -webkit-text-fill-color: #8a5f00 !important; animation: stepPulse 1s ease infinite; }
+    .ls-step.pending { background: rgba(0,0,0,0.03);      color: #a09585 !important; -webkit-text-fill-color: #a09585 !important; }
+    @keyframes stepPulse {
+        0%, 100% { opacity: 1; } 50% { opacity: 0.65; }
+    }
+
+    /* ── Risk gauge bar ──────────────────────────────────── */
+    .risk-gauge {
+        background: #f0ede6; border-radius: 20px; height: 12px;
+        overflow: hidden; margin: 8px 0;
+        box-shadow: inset 0 2px 6px rgba(0,0,0,0.08);
+    }
+    .risk-fill {
+        height: 100%; border-radius: 20px;
+        transition: width 1s cubic-bezier(.22,1,.36,1);
+        animation: riseFill 1.2s cubic-bezier(.22,1,.36,1) both;
+    }
+    @keyframes riseFill { from { width: 0 !important; } }
+
+    /* ── Section dividers ────────────────────────────────── */
+    .ls-divider {
+        height: 1px; background: linear-gradient(90deg, transparent, rgba(229,161,0,0.2), transparent);
+        margin: 1.5rem 0; border: none;
+    }
+    .ls-section-header {
+        display: flex; align-items: center; gap: 10px;
+        margin: 1.4rem 0 0.8rem; font-weight: 700; font-size: 1.05rem;
+        color: #1a1714 !important;
+    }
+    .ls-section-header .icon-box {
+        width: 32px; height: 32px; border-radius: 8px;
+        background: linear-gradient(135deg, rgba(229,161,0,0.15), rgba(255,140,66,0.15));
+        display: flex; align-items: center; justify-content: center;
+        font-size: 1rem;
+    }
+
+    /* ── Redirect chain ──────────────────────────────────── */
+    .redirect-step {
+        background: #fff; border-left: 3px solid #1f78b4;
+        border-radius: 8px; padding: 10px 14px;
+        font-family: 'JetBrains Mono', monospace; font-size: 0.8rem;
+        word-break: break-all; color: #2c5f8a !important;
+    }
+    .redirect-arrow { text-align: center; color: #b0a99c !important; font-size: 1rem; margin: 2px 0; }
+
+    /* ── Feature grid (researcher landing) ──────────────── */
+    .feature-grid {
+        display: grid; grid-template-columns: repeat(3, 1fr);
+        gap: 14px; margin-top: 1rem;
+    }
+    .feature-card {
+        background: #fffdf5; border: 1px solid rgba(229,161,0,0.13);
+        border-radius: 16px; padding: 1.3rem 1.1rem;
+        text-align: center; transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .feature-card:hover { transform: translateY(-4px); box-shadow: 0 8px 28px rgba(229,161,0,0.12); }
+    .feature-card .icon { font-size: 2rem; margin-bottom: 0.5rem; }
+    .feature-card strong { color: #1a1714 !important; font-size: 0.95rem; }
+    .feature-card p { color: #7a7268 !important; -webkit-text-fill-color: #7a7268 !important; font-size: 0.8rem; margin: 4px 0 0; }
+
+    /* ── Footer ──────────────────────────────────────────── */
+    .ls-footer {
+        text-align: center; padding: 1.2rem;
+        color: #a09585 !important; font-size: 0.78rem; font-weight: 500;
+        border-top: 1px solid rgba(229,161,0,0.1); margin-top: 2rem;
+        letter-spacing: 0.2px;
+    }
+    .ls-footer a { color: #c88b00 !important; text-decoration: none; }
+
+    /* ── Sidebar ─────────────────────────────────────────── */
+    [data-testid="stSidebar"] {
+        background: #fffef8 !important;
+        border-right: 1px solid rgba(229,161,0,0.12) !important;
+    }
+
+    /* ── st.subheader / st.header typography polish ─────── */
+    [data-testid="stHeadingWithActionElements"] h2,
+    [data-testid="stHeadingWithActionElements"] h3 {
+        font-weight: 700 !important;
+        font-size: 1.05rem !important;
+        color: #1a1714 !important;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        margin: 1.4rem 0 0.7rem !important;
+        padding-bottom: 0.5rem;
+        border-bottom: 2px solid rgba(229,161,0,0.15);
+    }
+
+    /* ── Toggle ─────────────────────────────────────────── */
+    [data-testid="stToggle"] [role="switch"][aria-checked="true"] {
+        background-color: #E5A100 !important;
+    }
+
+    /* ── Global mobile-safe utilities ───────────────────── */
+    /* Prevent any element from causing horizontal overflow */
+    .ls-card, .verdict-card, .info-card, .tactic-card, .feed-card, .stat-card {
+        max-width: 100%;
+        overflow-wrap: break-word;
+        word-break: break-word;
+    }
+    /* Badge rows always wrap */
+    .ls-header .badge-row { flex-wrap: wrap; }
+    /* Overall badge container centers on all sizes */
+    div[style*="text-align:center"] .overall-badge { max-width: 100%; }
+
+    /* ── Dashboard stat grid ─────────────────────────────── */
+    .ls-stat-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 14px;
+        margin-bottom: 1.2rem;
+    }
+    @media (max-width: 768px) {
+        .ls-stat-grid { grid-template-columns: repeat(2, 1fr) !important; gap: 10px !important; }
+    }
+    @media (max-width: 360px) {
+        .ls-stat-grid { grid-template-columns: 1fr 1fr !important; gap: 8px !important; }
+    }
+
+    @media (max-width: 768px) {
+        /* ── Header ───────────────────────────────────────── */
+        .ls-header {
+            padding: 1.4rem 1rem 1.1rem !important;
+            border-radius: 16px !important;
+            margin-bottom: 1.2rem !important;
+        }
+        .ls-header h1 { font-size: 1.9rem !important; }
+        .ls-header .tagline { font-size: 0.84rem !important; }
+
+        /* ── Container ────────────────────────────────────── */
+        .block-container {
+            padding-left: 0.75rem !important;
+            padding-right: 0.75rem !important;
+            padding-top: 1rem !important;
+        }
+
+        /* ── Stack ALL Streamlit columns on mobile ─────────── */
+        [data-testid="stHorizontalBlock"] {
+            flex-wrap: wrap !important;
+            gap: 0 !important;
+        }
+        [data-testid="column"] {
+            width: 100% !important;
+            flex: 1 1 100% !important;
+            min-width: 0 !important;
+        }
+
+        /* ── PRIMARY NAV TABS (Basic / Cyber / Dashboard) ───── */
+        /* Wrap the tab list in a scrollable container */
+        .stTabs [data-baseweb="tab-list"] {
+            overflow-x: auto !important;
+            flex-wrap: nowrap !important;
+            justify-content: flex-start !important;
+            -webkit-overflow-scrolling: touch !important;
+            scrollbar-width: none !important;
+            padding: 5px 5px 8px !important;
+            /* give a slight shadow hint that tabs continue off-screen */
+            -webkit-mask-image: linear-gradient(to right, black 85%, transparent 100%) !important;
+            mask-image: linear-gradient(to right, black 85%, transparent 100%) !important;
+        }
+        .stTabs [data-baseweb="tab-list"]::-webkit-scrollbar { display: none !important; }
+        .stTabs [data-baseweb="tab"] {
+            padding: 0.48rem 1rem !important;
+            font-size: 0.8rem !important;
+            white-space: nowrap !important;
+            flex-shrink: 0 !important;
+            border-radius: 10px !important;
+        }
+
+        /* ── ANALYST MODE RADIO (Basic / Deep Mode) ─────────── */
+        /* Scoped to .ls-mode-radio wrapper — does NOT affect other radios */
+        .ls-mode-radio [data-testid="stRadio"] {
+            width: 100% !important;
+        }
+        .ls-mode-radio [data-testid="stRadio"] > div {
+            width: 100% !important;
+            padding: 0 !important;
+            margin: 0 !important;
+        }
+        .ls-mode-radio [data-testid="stRadio"] > div[role="radiogroup"] {
+            flex-wrap: wrap !important;
+            gap: 6px !important;
+            padding: 0 !important;
+            margin: 0 !important;
+            align-items: stretch !important;
+        }
+        .ls-mode-radio [data-testid="stRadio"] > div[role="radiogroup"] > label {
+            flex: 1 1 calc(50% - 6px) !important;
+            min-width: 120px !important;
+            justify-content: center !important;
+            margin: 0 !important;
+        }
+
+        /* ── Cards ─────────────────────────────────────────── */
+        .ls-card, .verdict-card, .info-card, .tactic-card, .feed-card {
+            padding: 1rem 1.1rem !important;
+            border-radius: 14px !important;
+        }
+
+        /* ── Feature grid ───────────────────────────────────── */
+        .feature-grid { grid-template-columns: 1fr 1fr !important; }
+
+        /* ── Overall verdict badge ──────────────────────────── */
+        .overall-badge {
+            font-size: 1rem !important;
+            padding: 0.5rem 1.2rem !important;
+            letter-spacing: 0.8px !important;
+        }
+
+        /* ── Stat cards — 2-per-row on tablet ───────────────── */
+        .stat-card { min-height: 90px !important; }
+        .stat-num  { font-size: 2.4rem !important; }
+
+        /* ── Risk gauge ─────────────────────────────────────── */
+        .risk-gauge { height: 10px !important; }
+
+        /* ── Section headers ────────────────────────────────── */
+        .ls-section-header { font-size: 0.95rem !important; }
+
+        /* ── Redirect chain ─────────────────────────────────── */
+        .redirect-step { font-size: 0.72rem !important; word-break: break-all !important; }
+
+        /* ── Link buttons ───────────────────────────────────── */
+        .stLinkButton > a {
+            font-size: 0.78rem !important;
+            padding: 0.4rem 0.9rem !important;
+        }
+
+        /* ── Cyber deep mode: flex rows inside cards ────────── */
+        .ls-ioc-flex-row {
+            flex-direction: column !important;
+            align-items: flex-start !important;
+        }
+        .ls-ioc-flex-row .ls-ioc-ratio {
+            min-width: 0 !important;
+            width: 100% !important;
+            text-align: left !important;
+        }
+        .ls-vendor-count-row { flex-wrap: wrap !important; gap: 6px 12px !important; }
+
+        /* ── Community feed: upvote column stays inline ─────── */
+        /* Override full-stack for feed rows — keep upvote beside the card */
+        .ls-feed-row [data-testid="column"]:first-child { flex: 1 1 75% !important; }
+        .ls-feed-row [data-testid="column"]:last-child  { flex: 0 1 60px !important; width: auto !important; }
+    }
+
+    @media (max-width: 480px) {
+        .ls-header { padding: 1.1rem 0.85rem 1rem !important; }
+        .ls-header h1 { font-size: 1.5rem !important; }
+        .ls-header .tagline { font-size: 0.78rem !important; }
+        .ls-header .badge-row { gap: 4px !important; }
+        .ls-badge { font-size: 0.64rem !important; padding: 2px 7px !important; }
+        .feature-grid { grid-template-columns: 1fr !important; }
+        .overall-badge {
+            font-size: 0.88rem !important;
+            padding: 0.45rem 1rem !important;
+            letter-spacing: 0.5px !important;
+        }
+        .ls-card, .verdict-card, .info-card, .tactic-card {
+            padding: 0.85rem 0.9rem !important;
+        }
+
+        /* ── Primary tabs: shorter padding on tiny screens ──── */
+        .stTabs [data-baseweb="tab"] {
+            padding: 0.42rem 0.75rem !important;
+            font-size: 0.72rem !important;
+        }
+
+        /* ── Analyst mode radio: stack vertically on small phones ── */
+        .ls-mode-radio [data-testid="stRadio"] > div[role="radiogroup"] {
+            flex-direction: column !important;
+        }
+        .ls-mode-radio [data-testid="stRadio"] > div[role="radiogroup"] > label {
+            width: 100% !important;
+            min-width: 0 !important;
+            flex: 1 1 100% !important;
+        }
+
+        /* ── Stat cards — 2-per-row even on phones ──────────── */
+        .stat-card { min-height: 80px !important; }
+        .stat-num  { font-size: 2rem !important; }
+
+        /* ── Full-width buttons ──────────────────────────────── */
+        .stButton > button { width: 100% !important; }
+        .stLinkButton > a {
+            width: 100% !important;
+            display: block !important;
+            text-align: center !important;
+            box-sizing: border-box !important;
+        }
+    }
+    /* Respect OS motion preference — disable only decorative animations, keep functional transitions */
+    @media (prefers-reduced-motion: reduce) {
+        .particle, .ls-header::before { display: none !important; }
+        .ls-header, .ls-card, .verdict-card, .info-card, .tactic-card, .feed-card,
+        .overall-badge, .risk-fill, .stTabs [data-baseweb="tab-panel"] {
+            animation: none !important;
+        }
+        .stProgress > div > div > div { animation: none !important; }
+    }
