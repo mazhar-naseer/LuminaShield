@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1a2e,100:0f3460&height=200&section=header&text=Lumina%20Shield&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI-Powered%20Misinformation%20Detection%20%26%20Cyber%20Forensics%20Platform&descAlignY=58&descSize=15" width="100%" />
-
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
 <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
 <img src="https://img.shields.io/badge/Gemini_2.0-4285F4?style=for-the-badge&logo=google&logoColor=white" />
