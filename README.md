@@ -1,202 +1,163 @@
 <div align="center">
 
-# 🛡️ Lumina Shield
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1a2e,100:0f3460&height=200&section=header&text=Lumina%20Shield&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI-Powered%20Misinformation%20Detection%20%26%20Cyber%20Forensics%20Platform&descAlignY=58&descSize=15" width="100%" />
 
-### AI-Powered Misinformation Detection & Cyber Forensics Platform
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
+<img src="https://img.shields.io/badge/Gemini_2.0-4285F4?style=for-the-badge&logo=google&logoColor=white" />
+<img src="https://img.shields.io/badge/Groq_Llama_3.3-orange?style=for-the-badge" />
+<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
 
-[![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python)](https://www.python.org/)
-[![Streamlit](https://img.shields.io/badge/Streamlit-1.29.0-FF4B4B?logo=streamlit)](https://streamlit.io/)
-[![Gemini](https://img.shields.io/badge/Google_Gemini-2.0_Flash-4285F4?logo=google)](https://ai.google.dev/)
-[![Groq](https://img.shields.io/badge/Groq-Llama_3.3_70B-orange)](https://groq.com/)
-[![scikit-learn](https://img.shields.io/badge/scikit--learn-RAG_Index-F7931E?logo=scikitlearn)](https://scikit-learn.org/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow)](LICENSE)
+<br/><br/>
 
-> Detect fake news, phishing scams, manipulated content, and malicious URLs — with multilingual support, real-time threat intelligence, and an AI-powered email phishing scanner trained on 18,650 real-world samples.
+<i>Detect fake news, phishing scams, manipulated content, and malicious URLs — with multilingual support,<br/>real-time threat intelligence, and an AI-powered email phishing scanner trained on 18,650 real-world samples.</i>
 
 </div>
 
----
+<br/>
 
-## Table of Contents
+<div align="center">
 
-- [Overview](#overview)
-- [Key Features](#key-features)
-- [App Tabs](#app-tabs)
-  - [Basic Mode](#-basic-mode)
-  - [Cyber Analyst](#-cyber-analyst)
-    - [Basic Mode](#basic-mode-rapid-threat-scan)
-    - [Deep Mode](#deep-mode-full-osint--forensics)
-  - [Global Dashboard](#-global-dashboard)
-- [Email Phishing Scanner](#email-phishing-scanner)
-- [Architecture](#architecture)
-- [Agent System](#agent-system)
-- [Threat Intelligence Integrations](#threat-intelligence-integrations)
-- [Verdict System](#verdict-system)
-- [Getting Started](#getting-started)
-  - [Prerequisites](#prerequisites)
-  - [Installation](#installation)
-  - [Environment Variables](#environment-variables)
-  - [Running the App](#running-the-app)
-- [Project Structure](#project-structure)
-- [Community Features](#community-features)
-- [Tech Stack](#tech-stack)
-- [Contributing](#contributing)
+<img src="https://img.shields.io/badge/agents-9_specialized-2ea44f?style=flat-square" />
+<img src="https://img.shields.io/badge/intel_sources-30%2B-blue?style=flat-square" />
+<img src="https://img.shields.io/badge/languages-EN·UR·AR·ES-critical?style=flat-square" />
+<img src="https://img.shields.io/badge/license-MIT-yellow?style=flat-square" />
 
----
+</div>
 
-## Overview
+<br/>
 
-**Lumina Shield** is a multi-agent AI platform that analyzes viral messages, suspicious URLs, and social media content to detect misinformation, phishing campaigns, and manipulation tactics. It combines large language model reasoning with real-time threat intelligence feeds and a multi-layer verification pipeline.
+<div align="center">
 
-Built for a global audience, it supports **English, Urdu (Roman & Nastaliq), Spanish, Arabic and more** — and can be extended to any language Gemini understands.
+<h2>🛰️ Overview</h2>
 
-### What it solves
+</div>
 
-| Problem                                            | Lumina Shield's Approach                                                              |
-| -------------------------------------------------- | ------------------------------------------------------------------------------------- |
-| Viral fake news (WhatsApp, Telegram, social media) | AI decomposition into verifiable claims + LLM fact-checking                           |
-| Phishing / scam URLs                               | 12+ concurrent enrichment checks (VirusTotal, AbuseIPDB, WHOIS, DNS, SSL)             |
-| Phishing emails                                    | RAG index of 18,650 labeled emails + LLM classifier, forensics & campaign fingerprint |
-| Manipulation tactics in content                    | Pattern detection: urgency, fear, fake authority, suppression, social proof           |
-| Multilingual misinformation                        | Automatic language detection, transliteration, localized verdicts                     |
-| Domain impersonation                               | Typosquatting detection, domain age checks, DNS genealogy graphs                      |
+Lumina Shield is a multi-agent AI platform that analyzes viral messages, suspicious URLs, and social media content to detect misinformation, phishing campaigns, and manipulation tactics. It combines large language model reasoning with real-time threat intelligence feeds and a multi-layer verification pipeline.
 
----
+Built for a global audience — supports **English, Urdu (Roman & Nastaliq), Spanish, Arabic**, and extends to any language Gemini understands.
 
-## Key Features
+<br/>
 
-- **🔍 Multi-Layer Fact Checking** — 5-layer verification pipeline from whitelist matching to LLM knowledge fallback
-- **📧 Email Phishing Scanner** — LLM + RAG classifier trained on 18,650 real phishing emails; 4 analysis features
-- **🦠 IOC Enrichment** — Asynchronous parallel enrichment of IPs, domains, hashes, and emails via 30+ sources
-- **🧠 Manipulation Detection** — Identifies 6 psychological manipulation tactics (URGENCY, FEAR, FAKE_AUTHORITY, SUPPRESSION, RELIGIOUS_FRAMING, SOCIAL_PROOF)
-- **🌐 Multilingual** — English, Urdu (Roman + Nastaliq), Arabic, Spanish — extensible to any language supported by Gemini
-- **🗺️ Domain Genealogy** — Interactive network graph of DNS records, subdomains, registrar, and typosquatting neighbors
-- **🔬 Deep Mode** — Full OSINT pivot, passive DNS history, BGP/ASN intel, threat actor profiling, MITRE ATT&CK mapping, kill-chain reconstruction, and YARA/Snort rule forge
-- **📑 Deep Intelligence PDF** — Comprehensive branded report covering all basic forensics + deep analysis sections
-- **🌍 Heatmap** — Geographic distribution of detected misinformation by category
-- **👥 Community Feed** — Shared, deduplicated verdicts with upvote system
-- **📄 PDF Reports** — Forensic reports with branded layout, shareable PNG verdict cards, and QR codes
-- **⚡ Demo Mode** — Bypass API rate limits for testing and demonstrations
-- **💾 Disk Cache** — Persistent, namespace-based cache with expiry and purge UI
+<table>
+<tr><th align="left">Problem</th><th align="left">Lumina Shield's Approach</th></tr>
+<tr><td>Viral fake news (WhatsApp, Telegram, social media)</td><td>AI decomposition into verifiable claims + LLM fact-checking</td></tr>
+<tr><td>Phishing / scam URLs</td><td>12+ concurrent enrichment checks (VirusTotal, AbuseIPDB, WHOIS, DNS, SSL)</td></tr>
+<tr><td>Phishing emails</td><td>RAG index of 18,650 labeled emails + LLM classifier, forensics & campaign fingerprint</td></tr>
+<tr><td>Manipulation tactics in content</td><td>Pattern detection: urgency, fear, fake authority, suppression, social proof</td></tr>
+<tr><td>Multilingual misinformation</td><td>Automatic language detection, transliteration, localized verdicts</td></tr>
+<tr><td>Domain impersonation</td><td>Typosquatting detection, domain age checks, DNS genealogy graphs</td></tr>
+</table>
 
----
+<br/>
 
-## App Tabs
+<div align="center">
 
-The app is organized into **3 tabs**:
+<h2>✨ Key Features</h2>
 
-### 🌍 Basic Mode
+</div>
 
-Designed for general users, journalists, and anyone who receives a suspicious message:
+<table>
+<tr>
+<td width="50%" valign="top">
 
-- Paste any viral message, URL, or social media post
-- AI decomposes it into verifiable claims and extracts IOCs
-- 5-layer fact-check pipeline produces a plain-language verdict
-- Manipulation tactic detection (urgency, fear, fake authority, etc.)
-- Multilingual input and output support
-- **📧 Email Phishing Scanner** — sub-mode for pasting raw emails
+**🔍 Multi-Layer Fact Checking**
+<br/>5-layer verification pipeline from whitelist matching to LLM knowledge fallback
 
-### 🔍 Cyber Analyst
+**📧 Email Phishing Scanner**
+<br/>LLM + RAG classifier trained on 18,650 real phishing emails; 4 analysis features
 
-A single unified tab with a **Basic / Deep Mode** toggle at the top:
+**🦠 IOC Enrichment**
+<br/>Async parallel enrichment of IPs, domains, hashes, and emails via 30+ sources
 
-#### Basic Mode — Rapid Threat Scan
+**🧠 Manipulation Detection**
+<br/>Identifies 6 psychological tactics — urgency, fear, fake authority, suppression, religious framing, social proof
 
-Submit any URL, domain, IP address, or file hash for:
+</td>
+<td width="50%" valign="top">
 
-- Multi-engine VirusTotal scan with per-vendor verdict table
-- AI executive summary + narrative intelligence score
-- Attack scenario probability bars
-- Redirect chain visualization
-- IOC extraction table (IPs, domains, hashes, emails)
-- WHOIS, SSL certificate, HTTP response metadata
-- ThreatFox IOC database cross-reference
-- AlienVault OTX threat intelligence pulses
-- **📄 PDF Report** — branded forensic report
+**🗺️ Domain Genealogy**
+<br/>Interactive network graph of DNS records, subdomains, registrar, typosquatting neighbors
 
-#### Deep Mode — Full OSINT & Forensics
+**🔬 Deep Mode**
+<br/>Full OSINT pivot, passive DNS, BGP/ASN intel, threat actor profiling, MITRE ATT&CK mapping, kill-chain reconstruction, YARA/Snort forge
 
-Everything in Basic Mode, plus full infrastructure intelligence:
+**🌍 Community Intel**
+<br/>Geographic heatmap, trending campaigns, shared deduplicated verdict feed with upvotes
 
-| Feature                          | Description                                                                   |
-| -------------------------------- | ----------------------------------------------------------------------------- |
-| **🕸️ Threat Genealogy Graph**    | Interactive vis-network graph of DNS, IPs, subdomains, registrar, SPF/DMARC   |
-| **📡 Passive DNS History**       | CIRCL PDNS — every IP this domain ever resolved to                            |
-| **🌍 Subdomains**                | crt.sh certificate transparency subdomain enumeration                         |
-| **📧 Email Security**            | SPF / DMARC posture check                                                     |
-| **🔎 OSINT Pivot**               | Domain → IPs → ASN → sibling domains → open ports (Shodan) → CVEs             |
-| **📸 Web Screenshot**            | URLScan.io live snapshot with malice score                                    |
-| **🏘️ Typosquatting Detection**   | Active lookalike domain probing                                               |
-| **🦠 Campaign Intel**            | URLHaus, ThreatFox, campaign attribution, community timeline                  |
-| **🎯 Threat Actor Profile**      | AI-matched APT groups, MITRE ATT&CK tactics & techniques heatmap              |
-| **⛓️ Kill-Chain Reconstruction** | Phase-by-phase behavioral mapping to the Cyber Kill Chain                     |
-| **🛡️ YARA / Snort Forge**        | AI-generated detection rules ready to deploy in your SOC                      |
-| **📝 Research Annotations**      | Tag and note domains; stored in local SQLite                                  |
-| **📑 Deep Intelligence PDF**     | Full report: forensics + threat actor + kill chain + YARA/Snort + annotations |
+**📄 Branded PDF Reports**
+<br/>Forensic reports with shareable PNG verdict cards and QR codes
 
-### 📊 Global Dashboard
+</td>
+</tr>
+</table>
 
-- **Folium heatmap** — geographic misinformation density by city
-- **Threat timeline** — Plotly area chart of reports over time by verdict
-- **Verdict breakdown** — pie and bar charts
-- **Community Feed** — filterable, sortable shared intelligence feed with upvote system
+<br/>
 
----
+<div align="center">
 
-## Email Phishing Scanner
+<h2>🗂️ App Tabs</h2>
 
-Available as a dedicated **"📧 Email Phishing"** mode inside the Basic Mode tab. Paste any raw email (headers + body) and the pipeline runs four sequential analyses:
+</div>
 
-### Feature 1 — 🎯 AI Email Classifier (LLM + RAG)
+<table>
+<tr>
+<td width="33%" valign="top" align="center">
 
-A **TF-IDF RAG index** is built at startup from the full training corpus of **18,650 labeled emails** (7,328 phishing, 11,322 safe). For each new email:
+**🌍**
+<br/>
+**Basic Mode**
 
-1. The top-6 most similar training emails are retrieved via cosine similarity
-2. Retrieved examples + their labels are injected into the LLM context
-3. **Groq `llama-3.3-70b-versatile`** classifies the email and returns:
-   - **Verdict**: `Phishing Email` or `Safe Email`
-   - **Confidence**: 0–100%
-   - **Risk Level**: Critical / High / Medium / Low
-   - **Red Flags**: specific reasons it looks like phishing
-   - **Safe Signals**: reasons it might be legitimate
-   - **RAG Examples**: the nearest training emails with similarity scores
+Paste a message, URL, screenshot, or voice note. 5-layer fact-check pipeline returns a plain-language verdict, manipulation tactics, and multilingual output. Includes a dedicated **📧 Email Phishing** sub-mode.
 
-### Feature 2 — 🧬 Phishing DNA: Campaign Fingerprint
+</td>
+<td width="33%" valign="top" align="center">
 
-The LLM matches the email against **12 worldwide phishing archetypes** and identifies:
+**🔍**
+<br/>
+**Cyber Analyst**
 
-| Field          | Example                                              |
-| -------------- | ---------------------------------------------------- |
-| Archetype      | `Credential Harvesting`, `Romance Scam`, `BEC`, etc. |
-| Campaign Name  | `Nigerian Prince Variant`, `PayPal Suspension Lure`  |
-| Tactics Used   | Urgency, impersonation, fake authority               |
-| Target Profile | Elderly users, corporate finance teams, etc.         |
-| Global Regions | Countries / regions where this campaign is active    |
-| Why Dangerous  | One-sentence real-world harm summary                 |
+Basic/Deep toggle. **Basic** = rapid VirusTotal + IOC scan with AI executive summary. **Deep** = full OSINT — passive DNS, ASN/Shodan pivot, threat-actor profiling, kill-chain reconstruction, YARA/Snort forge.
 
-Supported archetypes: Credential Harvesting · Financial Scam / Advance Fee Fraud · Lottery / Prize Notification · Romance / Emotional Manipulation · Urgent Account Alert · CEO / Executive Impersonation (BEC) · Package / Delivery Scam · Tech Support Scam · Adult / Sextortion · Malware / Attachment Lure · Charity / Disaster Relief Fraud · Job Offer Scam
+</td>
+<td width="33%" valign="top" align="center">
 
-### Feature 3 — 🔬 Header & Link Forensics
+**📊**
+<br/>
+**Global Dashboard**
 
-- **Header extraction** — From, Reply-To, Subject, To (mismatch is a strong phishing signal)
-- **Sender trust score** (0–100) based on free-domain use, missing sender, reply-to mismatch
-- **URL suspicion scoring** — Flags suspicious TLDs, IP-as-domain, URL shorteners, deceptive keywords
-- **Keyword hits** — 20+ known phishing trigger words detected in body text
-- **LLM forensic assessment** — Plain-language explanation of what the AI sees
+Folium heatmap of misinformation density, Plotly trend charts by verdict, and a filterable/sortable community intelligence feed.
 
-### Feature 4 — 🛡️ Personalised Safety Report
+</td>
+</tr>
+</table>
 
-- **Attacker Goal** — What the attacker is trying to achieve
-- **If You Comply** — Specific harm that would result
-- **Immediate Action Steps** — Numbered list of what to do right now
-- **WhatsApp Warning Message** — Ready-to-forward warning in the email's own language
-- **Full Safety Summary** — Written for non-technical readers
+<br/>
 
-> **LLM Stack:** Groq `llama-3.3-70b-versatile` is the primary inference engine. Gemini `gemini-2.0-flash` is the automatic fallback.
+<div align="center">
 
----
+<h2>📧 Email Phishing Scanner</h2>
 
-## Architecture
+</div>
+
+A dedicated mode inside Basic Mode — paste a raw email (headers + body) and it runs four sequential analyses:
+
+| # | Feature | What it does |
+|---|---|---|
+| 1 | 🎯 **AI Email Classifier (LLM + RAG)** | TF-IDF RAG index over 18,650 labeled emails; retrieves top-6 similar examples, then Groq `llama-3.3-70b-versatile` returns verdict, confidence, risk level, red flags & safe signals |
+| 2 | 🧬 **Phishing DNA: Campaign Fingerprint** | Matches against 12 worldwide phishing archetypes (Credential Harvesting, BEC, Romance Scam, etc.) with campaign name, tactics, target profile, and region |
+| 3 | 🔬 **Header & Link Forensics** | From/Reply-To mismatch detection, sender trust score, URL suspicion scoring, 20+ phishing keyword hits |
+| 4 | 🛡️ **Personalised Safety Report** | Attacker's goal, consequences of compliance, action steps, and a ready-to-forward WhatsApp warning in the email's own language |
+
+<p align="center"><sub>⚙️ Primary inference: Groq <code>llama-3.3-70b-versatile</code> · Fallback: Gemini <code>gemini-2.0-flash</code></sub></p>
+
+<br/>
+
+<div align="center">
+
+<h2>🏗️ Architecture</h2>
+
+</div>
 
 ```
 Viral Message / URL
@@ -235,205 +196,144 @@ Viral Message / URL
                   │
         ┌─────────┼──────────────┐
         ▼         ▼              ▼
-   Citizen    Cyber Card    Deep Mode
-    Card      (Basic)       (OSINT + ATT&CK
+   Citizen    Cyber Card    Researcher /
+    Card      (Basic)       Deep Mode
+                             (OSINT + ATT&CK
                              + Kill Chain
                              + YARA/Snort)
 ```
 
----
+<br/>
 
-## Agent System
+<div align="center">
 
-Lumina Shield is built around **9 specialized agents**:
+<h2>🧠 Agent System</h2>
 
-### 1. `Translator`
+</div>
 
-Detects language, transliterates non-Latin scripts to normalized English, and extracts structured artifacts (URLs, IPs, phone numbers, emails) from raw message text.
+Nine specialized agents operate in a coordinated pipeline:
 
-### 2. `Decomposer`
+| # | Agent | Responsibility |
+|---|---|---|
+| 1 | **Translator** | Language detection, transliteration of non-Latin scripts, IOC extraction from raw text |
+| 2 | **Decomposer** | Gemini-structured breakdown into claims, CTAs, and metadata (entities, dates, amounts) |
+| 3 | **Misinfo Investigator** | 5-layer verification — whitelist → structural red-flags → similarity scoring → domain age → LLM fallback |
+| 4 | **Threat Investigator** | 12 concurrent enrichment tasks (VT, AbuseIPDB, OTX, WHOIS, passive DNS, SSL, geo/ASN, Shodan, PhishTank, URLhaus, URLScan, crt.sh) + threat-actor profiling, kill-chain reconstruction, YARA/Snort generation |
+| 5 | **Tactic Analyser** | Detects 6 manipulation patterns — URGENCY, FEAR, FAKE_AUTHORITY, SUPPRESSION, RELIGIOUS_FRAMING, SOCIAL_PROOF |
+| 6 | **Narrator** | Renders persona-specific output cards — Citizen, Cyber, Researcher |
+| 7 | **Cartographer** | Builds the interactive domain genealogy graph (DNS, subdomains, registrar, typosquatting) via Pyvis/NetworkX |
+| 8 | **Searcher** | Two-pass web verification — Gemini grounded search → Groq structures the verdict |
+| 9 | **Email Phishing Agent** | TF-IDF RAG index (20k features) + classification, campaign fingerprinting, forensics, safety report generation |
 
-Uses Gemini with structured JSON prompts to break a viral message into:
+<br/>
 
-- **Claims** — Categorized as factual, statistical, identity, policy, or crisis
-- **CTAs** — Links, phone numbers, download instructions
-- **Metadata** — Named entities, dates, locations, monetary amounts
+<div align="center">
 
-### 3. `Misinfo Investigator`
+<h2>🌐 Threat Intelligence Integrations</h2>
 
-Five-layer verification engine:
+</div>
 
-1. **Whitelist** — Direct match against a curated list of trusted global sources
-2. **Structural red-flags** — Government/brand keyword spoofing, free TLD abuse (`.xyz`, `.tk`, `.ml`)
-3. **Similarity scoring** — Levenshtein distance against trusted domains
-4. **Domain age** — WHOIS creation date; domains < 30 days old flagged
-5. **LLM fallback** — Gemini knowledge-grounded web search with Groq structuring
+<table>
+<tr>
+<td width="50%" valign="top">
 
-### 4. `Threat Investigator`
+**Paid / API-Keyed**
 
-Runs **12 concurrent async enrichment tasks** on every IOC extracted:
+| Service | Provides |
+|---|---|
+| VirusTotal | Vendor detections, category |
+| AbuseIPDB | IP abuse confidence score |
+| AlienVault OTX | Threat pulses, malware families |
+| URLScan.io | Live screenshot, DOM snapshot |
+| Google Safe Browsing | Malware/phishing classification |
+| Shodan | Open ports, banners, CVEs |
 
-- VirusTotal scan, AbuseIPDB score, AlienVault OTX pulses
-- WHOIS registration data, passive DNS history (CIRCL PDNS)
-- SSL/TLS certificate chain, HTTP response headers
-- Geolocation + ASN (BGPView), Shodan open ports & CVEs
-- PhishTank lookup, URLhaus check, URLScan live scan
-- Certificate transparency subdomains (crt.sh)
+</td>
+<td width="50%" valign="top">
 
-Also provides deep-mode AI functions:
+**Free / No Auth**
 
-- `generate_threat_actor_profile` — APT attribution + MITRE ATT&CK mapping
-- `generate_kill_chain_timeline` — Phase-by-phase Cyber Kill Chain reconstruction
-- `generate_yara_rule` / `generate_snort_rule` — AI-generated detection rules
+| Service | Provides |
+|---|---|
+| WHOIS | Registrar, creation/expiry |
+| dnspython | A/AAAA/MX/NS/TXT/CNAME/SOA |
+| crt.sh | Subdomain discovery |
+| ThreatFox / URLhaus | Malware C2s, distribution URLs |
+| PhishTank | Crowdsourced phishing URLs |
+| CIRCL PDNS · BGPView | Passive DNS, ASN intel |
 
-### 5. `Tactic Analyser`
+</td>
+</tr>
+</table>
 
-Identifies psychological manipulation patterns in message text:
+<br/>
 
-| Tactic              | Example Pattern                                                    |
-| ------------------- | ------------------------------------------------------------------ |
-| `URGENCY`           | "Act within 24 hours or lose your account"                         |
-| `FEAR`              | "Your account will be blocked"                                     |
-| `FAKE_AUTHORITY`    | Impersonating government agencies, officials, or well-known brands |
-| `SUPPRESSION`       | "Don't tell anyone, limited seats"                                 |
-| `RELIGIOUS_FRAMING` | Exploiting religious or cultural sentiment to encourage sharing    |
-| `SOCIAL_PROOF`      | "Thousands have already registered"                                |
+<div align="center">
 
-### 6. `Narrator`
+<h2>⚖️ Verdict System</h2>
 
-Transforms raw analysis into persona-appropriate output cards:
+</div>
 
-- **Citizen Card** — Plain-language verdict, WhatsApp reply template, action guide
-- **Cyber Card** — Risk score (0–10), severity rating, IOC summary table
-- **Researcher Card** — Domain genealogy graph, campaign fingerprint, confidence reasoning
+<table>
+<tr>
+<td width="55%" valign="top">
 
-### 7. `Cartographer`
+**Final Verdicts**
 
-Builds an interactive **domain genealogy graph** using Pyvis/NetworkX:
+| Verdict | Meaning |
+|---|---|
+| ✅ TRUE | Accurate, safe to share |
+| ❌ FALSE | Fabricated content |
+| 🚫 FAKE | Fraudulent / scam site |
+| ⚠️ SCAM | Real scheme, fake official link |
+| 🔶 MANIPULATED | True facts, deceptive framing |
+| 🔀 MIXTURE | Mix of true and false claims |
 
-- DNS records: A, AAAA, MX, NS, TXT, CNAME
-- Certificate transparency subdomain enumeration
-- Registrar, creation date, country node
-- Typosquatting neighbor detection and active domain probing
+</td>
+<td width="45%" valign="top">
 
-### 8. `Searcher`
+**Risk Score (0–10)**
 
-Two-pass web verification:
+| Score | Severity |
+|---|---|
+| 0–2 | 🟢 LOW |
+| 3–5 | 🟡 MEDIUM |
+| 6–7 | 🔴 HIGH |
+| 8–10 | 🚨 CRITICAL |
 
-1. **Gemini** performs grounded web searches and returns source metadata
-2. **Groq (Llama)** structures results into a JSON verdict with confidence score
+<sub>Derived from URL red-flags, domain age, VT detections, AbuseIPDB score, and trusted-domain similarity.</sub>
 
-### 9. `Email Phishing Agent`
+</td>
+</tr>
+</table>
 
-LLM + RAG pipeline for email phishing analysis:
+<br/>
 
-- Builds a **TF-IDF index** (20,000 features, bigrams, sublinear TF) over 18,650 labeled emails at startup
-- `classify_email` — RAG retrieval + Groq LLM classification
-- `analyse_phishing_dna` — Campaign archetype + psychological tactics
-- `analyse_email_forensics` — Header/link heuristics + LLM assessment
-- `generate_safety_report` — Personalised action guide + shareable warning
+<div align="center">
 
----
+<h2>⚙️ Getting Started</h2>
 
-## Threat Intelligence Integrations
+</div>
 
-### Paid / API-Keyed
-
-| Service                  | Data Provided                                         |
-| ------------------------ | ----------------------------------------------------- |
-| **VirusTotal**           | URL/domain/hash scanning, vendor detections, category |
-| **AbuseIPDB**            | IP abuse confidence score, country, ISP, reports      |
-| **AlienVault OTX**       | Threat intelligence pulses, malware families          |
-| **URLScan.io**           | Live site screenshot, DOM snapshot, verdict           |
-| **Google Safe Browsing** | Malware / phishing classification                     |
-| **Shodan**               | Open ports, banners, CVE references                   |
-
-### Free / No Auth Required
-
-| Service                  | Data Provided                                       |
-| ------------------------ | --------------------------------------------------- |
-| **WHOIS**                | Domain registrar, creation/expiry dates, registrant |
-| **dnspython**            | A, AAAA, MX, NS, TXT, CNAME, SOA records            |
-| **crt.sh**               | Certificate transparency subdomain discovery        |
-| **ThreatFox** (abuse.ch) | IOC database — malware C2s, botnet infrastructure   |
-| **URLhaus** (abuse.ch)   | Malware distribution URLs                           |
-| **PhishTank**            | Crowdsourced phishing URL list                      |
-| **ip-api.com**           | IP geolocation, ASN, org (45 req/min)               |
-| **CIRCL PDNS**           | Passive DNS history                                 |
-| **BGPView**              | ASN info, IP prefix, upstream peers                 |
-| **HackerTarget**         | Reverse IP lookup                                   |
-
----
-
-## Verdict System
-
-### Final Verdicts (User-Facing)
-
-| Verdict          | Meaning                                                       |
-| ---------------- | ------------------------------------------------------------- |
-| ✅ `TRUE`        | Claim is accurate and safe to share                           |
-| ❌ `FALSE`       | Completely fabricated content                                 |
-| 🚫 `FAKE`        | Fraudulent / scam website                                     |
-| ⚠️ `SCAM`        | Real scheme name + fake official link (credential harvesting) |
-| 🔶 `MANIPULATED` | True facts wrapped in deceptive framing                       |
-| 🔀 `MIXTURE`     | Mix of accurate and false claims                              |
-
-### Risk Score
-
-A composite score (0–10) derived from:
-
-- Structural URL red-flags
-- Domain registration age
-- VirusTotal vendor detections
-- AbuseIPDB confidence score
-- Similarity to known-trusted domains
-
-| Score | Severity    |
-| ----- | ----------- |
-| 0–2   | 🟢 LOW      |
-| 3–5   | 🟡 MEDIUM   |
-| 6–7   | 🔴 HIGH     |
-| 8–10  | 🚨 CRITICAL |
-
----
-
-## Getting Started
-
-### Prerequisites
-
-- Python 3.10 or higher
-- A **Groq API key** (primary LLM — free tier, no quota issues)
-- A **Google Gemini API key** (fallback LLM + web search grounding)
-- Optional API keys for enhanced threat intelligence (see [Environment Variables](#environment-variables))
-
-### Installation
+**Prerequisites:** Python 3.10+, a Groq API key (primary LLM), a Gemini API key (fallback + search grounding). Everything else is optional.
 
 ```bash
-# 1. Clone the repository
+# Clone & set up environment
 git clone https://github.com/your-username/lumina-shield.git
 cd lumina-shield
-
-# 2. Create and activate a virtual environment
 python -m venv venv
+source venv/bin/activate      # Windows: venv\Scripts\activate
 
-# Windows
-venv\Scripts\activate
-
-# macOS / Linux
-source venv/bin/activate
-
-# 3. Install dependencies
+# Install dependencies
 pip install -r requirements.txt
 ```
 
-### Environment Variables
-
-Create a `.env` file in the root directory. A minimal setup requires only the first two keys:
+**Configure `.env`:**
 
 ```env
 # ── Required ──────────────────────────────────────────────────────────────────
-GROQ_API_KEY=your_groq_api_key          # Primary LLM (llama-3.3-70b-versatile)
-GEMINI_API_KEY=your_google_gemini_api_key  # Fallback LLM + web search grounding
+GROQ_API_KEY=your_groq_api_key
+GEMINI_API_KEY=your_google_gemini_api_key
 
 # ── Threat Intelligence (optional but recommended) ────────────────────────────
 VIRUSTOTAL_API_KEYS=["your_vt_key_1", "your_vt_key_2"]
@@ -443,7 +343,7 @@ URLSCAN_API_KEY=your_urlscan_key
 SAFE_BROWSING_API_KEY=your_google_safe_browsing_key
 SHODAN_API_KEY=your_shodan_key
 
-# ── Feature Flags (optional) ──────────────────────────────────────────────────
+# ── Feature Flags ─────────────────────────────────────────────────────────────
 ENABLE_VIRUSTOTAL=true
 ENABLE_WHOIS=true
 ENABLE_ABUSEIPDB=true
@@ -451,595 +351,116 @@ ENABLE_ALIENVAULT_OTX=true
 LOG_LEVEL=INFO
 ```
 
-> **Note:** Multiple API keys can be provided as JSON arrays for automatic rotation to handle rate limits.
+<sub>💡 Multiple API keys can be passed as JSON arrays for automatic rotation under rate limits.</sub>
 
-### Running the App
+**Run it:**
 
 ```bash
 streamlit run app.py
 ```
 
-The app will be available at `http://localhost:8501` by default.
+Available at `http://localhost:8501`.
 
----
+<br/>
 
-## Project Structure
+<div align="center">
+
+<h2>🗂️ Project Structure</h2>
+
+</div>
 
 ```
 lumina-shield/
 │
-├── app.py                        # Streamlit application entry point
-├── gemini_test.py                # Standalone Gemini search testing
+├── app.py                        Streamlit application entry point
 ├── requirements.txt
 │
-├── agents/                       # 9 specialized AI agents
-│   ├── translator.py             # Language detection & IOC extraction
-│   ├── decomposer.py             # Claim + CTA decomposition
-│   ├── misinfo_investigator.py   # 5-layer fact-checking engine
-│   ├── threat_investigator.py    # Async IOC enrichment + deep AI analysis
-│   ├── tactic_analyser.py        # Manipulation pattern detection
-│   ├── narrator.py               # Persona-specific output generation
-│   ├── cartographer.py           # Domain genealogy graph + typosquatting
-│   ├── searcher.py               # Web search + LLM structuring
-│   └── email_phishing_agent.py   # LLM + RAG email phishing scanner (4 features)
+├── agents/                       9 specialized AI agents
+│   ├── translator.py
+│   ├── decomposer.py
+│   ├── misinfo_investigator.py
+│   ├── threat_investigator.py
+│   ├── tactic_analyser.py
+│   ├── narrator.py
+│   ├── cartographer.py
+│   ├── searcher.py
+│   └── email_phishing_agent.py
 │
 ├── utils/
-│   ├── api_clients.py            # HTTP client wrappers for all integrations
-│   ├── cache.py                  # In-memory cache utilities
-│   ├── disk_cache.py             # Persistent namespace-based cache
-│   └── report_generator.py       # PDF reports: basic forensic + deep intelligence
+│   ├── api_clients.py            HTTP client wrappers for all integrations
+│   ├── cache.py                  In-memory cache utilities
+│   ├── disk_cache.py             Persistent namespace-based cache
+│   └── report_generator.py       PDF reports — basic forensic + deep intelligence
 │
 ├── data/
-│   ├── db.py                     # SQLite database schema & operations
-│   ├── source_whitelist.json     # Curated trusted global source list
+│   ├── db.py                     SQLite schema & operations
+│   ├── source_whitelist.json     Curated trusted global source list
 │   └── email_csv/
-│       └── Phishing_Email.csv    # 18,650 labeled emails (RAG training corpus)
+│       └── Phishing_Email.csv    18,650-email RAG training corpus
 │
-├── lib/                          # Bundled frontend libraries
-│   ├── vis-9.1.2/                # vis-network (graph visualization)
-│   ├── tom-select/               # Tom Select (dropdown UI)
-│   └── bindings/
-│       └── utils.js
+├── lib/                          Bundled frontend libs (vis-network, Tom Select)
 │
-└── scripts/                      # Developer utility scripts
-    ├── fix_prompt.py
-    ├── scratch_dns.py
-    └── write_searcher.py
+└── scripts/                      Developer utility scripts
 ```
 
----
+<br/>
 
-## Community Features
+<div align="center">
 
-- **Community Feed** — Anonymized verdict snippets shared across users, deduplicated by content hash
-- **Upvote System** — Community validation of verdicts
-- **Annotations** — Tag and annotate URLs/domains with researcher notes; exported in Deep Intelligence PDF
-- **Heatmap** — Folium-based geographic map showing misinformation density by city and category
-- **Trending Campaigns** — Automatically surfaces recurring domains and claim patterns
+<h2>🎭 Persona Modes</h2>
 
----
+</div>
 
-## Tech Stack
+| Persona | Audience | Output |
+|---|---|---|
+| **Citizen** | General public | Plain-language verdict, WhatsApp-ready reply, action guide |
+| **Cyber** | Security analysts | Risk score, severity badge, IOC table, WHOIS/SSL details |
+| **Researcher** | Journalists / academics | Domain genealogy graph, campaign archetype, PDF report |
 
-| Category                | Technology                              |
-| ----------------------- | --------------------------------------- |
-| **UI Framework**        | Streamlit 1.29.0                        |
-| **Primary LLM**         | Groq — Llama 3.3 70B Versatile          |
-| **Fallback LLM**        | Google Gemini 2.0 Flash                 |
-| **RAG / ML**            | scikit-learn TF-IDF (20k features)      |
-| **Database**            | SQLite (via Python `sqlite3`)           |
-| **Async Execution**     | Python `asyncio` + `concurrent.futures` |
-| **Graph Visualization** | NetworkX + Pyvis + vis-network.js       |
-| **Map Visualization**   | Folium                                  |
-| **Data Visualization**  | Plotly                                  |
-| **PDF Generation**      | ReportLab (basic forensic + deep intel) |
-| **Image Generation**    | Pillow (PIL)                            |
-| **QR Codes**            | qrcode                                  |
-| **Web Scraping**        | requests + BeautifulSoup4               |
-| **DNS Resolution**      | dnspython                               |
-| **Text Processing**     | regex, textwrap                         |
-| **Input Validation**    | validators                              |
-| **Email Training Data** | 18,650 labeled phishing/safe emails     |
+<br/>
 
----
+<div align="center">
 
-## Contributing
+<h2>🛠️ Tech Stack</h2>
 
-Contributions are welcome. Please open an issue first to discuss significant changes.
+</div>
+
+| Category | Technology |
+|---|---|
+| UI Framework | Streamlit |
+| Primary LLM | Groq — Llama 3.3 70B Versatile |
+| Fallback LLM | Google Gemini 2.0 Flash |
+| RAG / ML | scikit-learn TF-IDF (20k features) |
+| Database | SQLite |
+| Async Execution | Python `asyncio` + `concurrent.futures` |
+| Graph Visualization | NetworkX + Pyvis + vis-network.js |
+| Map / Data Viz | Folium, Plotly |
+| PDF Generation | ReportLab |
+| Image / QR | Pillow, qrcode |
+| Web Scraping | requests + BeautifulSoup4 |
+| DNS Resolution | dnspython |
+
+<br/>
+
+<div align="center">
+
+<h2>🤝 Contributing</h2>
+
+</div>
+
+Contributions are welcome — please open an issue first to discuss significant changes.
 
 1. Fork the repository
 2. Create a feature branch: `git checkout -b feature/your-feature`
 3. Commit your changes: `git commit -m "feat: add your feature"`
 4. Push and open a Pull Request
 
----
+<br/>
 
 <div align="center">
 
-**Lumina Shield** © 2026 · AI-Powered Misinformation Defense  
-Built to protect communities from digital deception.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f3460,100:1a1a2e&height=100&section=footer" width="100%" />
 
----
-
-## Table of Contents
-
-- [Overview](#overview)
-- [Key Features](#key-features)
-- [Email Phishing Scanner](#email-phishing-scanner)
-- [Architecture](#architecture)
-- [Agent System](#agent-system)
-- [Threat Intelligence Integrations](#threat-intelligence-integrations)
-- [Verdict System](#verdict-system)
-- [Getting Started](#getting-started)
-  - [Prerequisites](#prerequisites)
-  - [Installation](#installation)
-  - [Environment Variables](#environment-variables)
-  - [Running the App](#running-the-app)
-- [Project Structure](#project-structure)
-- [Persona Modes](#persona-modes)
-- [Community Features](#community-features)
-- [Tech Stack](#tech-stack)
-- [Contributing](#contributing)
-
----
-
-## Overview
-
-**Lumina Shield** is a multi-agent AI platform that analyzes viral messages, suspicious URLs, and social media content to detect misinformation, phishing campaigns, and manipulation tactics. It combines large language model reasoning with real-time threat intelligence feeds and a multi-layer verification pipeline.
-
-Built for a global audience, it supports **English, Urdu (Roman & Nastaliq), Spanish, Arabic and more** — and can be extended to any language Gemini understands.
-
-### What it solves
-
-| Problem                                            | Lumina Shield's Approach                                                              |
-| -------------------------------------------------- | ------------------------------------------------------------------------------------- |
-| Viral fake news (WhatsApp, Telegram, social media) | AI decomposition into verifiable claims + LLM fact-checking                           |
-| Phishing / scam URLs                               | 12+ concurrent enrichment checks (VirusTotal, AbuseIPDB, WHOIS, DNS, SSL)             |
-| Phishing emails                                    | RAG index of 18,650 labeled emails + LLM classifier, forensics & campaign fingerprint |
-| Manipulation tactics in content                    | Pattern detection: urgency, fear, fake authority, suppression, social proof           |
-| Multilingual misinformation                        | Automatic language detection, transliteration, localized verdicts                     |
-| Domain impersonation                               | Typosquatting detection, domain age checks, DNS genealogy graphs                      |
-
----
-
-## Key Features
-
-- **🔍 Multi-Layer Fact Checking** — 5-layer verification pipeline from whitelist matching to LLM knowledge fallback
-- **📧 Email Phishing Scanner** — LLM + RAG classifier trained on 18,650 real phishing emails; 4 analysis features (see below)
-- **🦠 IOC Enrichment** — Asynchronous parallel enrichment of IPs, domains, hashes, and emails via 30+ sources
-- **🧠 Manipulation Detection** — Identifies 6 psychological manipulation tactics (URGENCY, FEAR, FAKE_AUTHORITY, SUPPRESSION, RELIGIOUS_FRAMING, SOCIAL_PROOF)
-- **🌐 Multilingual** — English, Urdu (Roman + Nastaliq), Arabic, Spanish — extensible to any language supported by Gemini
-- **🗺️ Domain Genealogy** — Interactive network graph of DNS records, subdomains, registrar, and typosquatting neighbors
-- **🌍 Heatmap** — Geographic distribution of detected misinformation by category
-- **👥 Community Feed** — Shared, deduplicated verdicts with upvote system
-- **📄 PDF Reports** — Full forensic report with branded layout, shareable PNG verdict cards, and QR codes
-- **⚡ Demo Mode** — Bypass API rate limits for testing and demonstrations
-- **💾 Disk Cache** — Persistent, namespace-based cache with expiry and purge UI
-
----
-
-## Email Phishing Scanner
-
-Available as a dedicated **"📧 Email Phishing"** mode inside the Basic Mode tab. Paste any raw email (headers + body) and the pipeline runs four sequential analyses:
-
-### Feature 1 — 🎯 AI Email Classifier (LLM + RAG)
-
-A **TF-IDF RAG index** is built at startup from the full training corpus of **18,650 labeled emails** (7,328 phishing, 11,322 safe). For each new email:
-
-1. The top-6 most similar training emails are retrieved via cosine similarity
-2. Retrieved examples + their labels are injected into the LLM context
-3. **Groq `llama-3.3-70b-versatile`** classifies the email and returns:
-   - **Verdict**: `Phishing Email` or `Safe Email`
-   - **Confidence**: 0–100%
-   - **Risk Level**: Critical / High / Medium / Low
-   - **Red Flags**: specific reasons it looks like phishing
-   - **Safe Signals**: reasons it might be legitimate
-   - **RAG Examples**: the nearest training emails with similarity scores, shown in the UI
-
-### Feature 2 — 🧬 Phishing DNA: Campaign Fingerprint
-
-The LLM matches the email against **12 worldwide phishing archetypes** and identifies:
-
-| Field          | Example                                              |
-| -------------- | ---------------------------------------------------- |
-| Archetype      | `Credential Harvesting`, `Romance Scam`, `BEC`, etc. |
-| Campaign Name  | `Nigerian Prince Variant`, `PayPal Suspension Lure`  |
-| Tactics Used   | Urgency, impersonation, fake authority               |
-| Target Profile | Elderly users, corporate finance teams, etc.         |
-| Global Regions | Countries / regions where this campaign is active    |
-| Why Dangerous  | One-sentence real-world harm summary                 |
-
-Supported archetypes: Credential Harvesting · Financial Scam / Advance Fee Fraud · Lottery / Prize Notification · Romance / Emotional Manipulation · Urgent Account Alert · CEO / Executive Impersonation (BEC) · Package / Delivery Scam · Tech Support Scam · Adult / Sextortion · Malware / Attachment Lure · Charity / Disaster Relief Fraud · Job Offer Scam
-
-### Feature 3 — 🔬 Header & Link Forensics
-
-Regex-based extraction of email metadata combined with heuristic URL scoring:
-
-- **Header extraction** — From, Reply-To, Subject, To (mismatch between From and Reply-To is a strong phishing signal)
-- **Sender trust score** (0–100) based on free-domain use, missing sender, reply-to mismatch
-- **URL suspicion scoring** — Flags suspicious TLDs, IP-as-domain, URL shorteners, deceptive keywords, deep subdomains
-- **Keyword hits** — 20+ known phishing trigger words detected in body text
-- **LLM forensic assessment** — Plain-language explanation of what the AI sees in the metadata
-
-### Feature 4 — 🛡️ Personalised Safety Report
-
-Generates a human-friendly safety guide tailored to the detected campaign:
-
-- **Attacker Goal** — What the attacker is trying to achieve
-- **If You Comply** — Specific harm that would result from following the email's instructions
-- **Immediate Action Steps** — Numbered list of what to do right now
-- **WhatsApp Warning Message** — Ready-to-forward warning in the email's own language
-- **Full Safety Summary** — Written for non-technical readers
-
-> **LLM Stack:** Groq `llama-3.3-70b-versatile` is the primary inference engine (generous free tier, no quota issues). Gemini `gemini-2.0-flash` is the automatic fallback if Groq is unavailable.
-
----
-
-## Architecture
-
-```
-Viral Message / URL
-        │
-        ▼
-┌───────────────┐
-│  Translator   │  Language detection, transliteration, IOC extraction
-└───────┬───────┘
-        │
-        ▼
-┌───────────────┐
-│  Decomposer   │  Extract claims, CTAs, entities, dates, locations (Gemini)
-└───────┬───────┘
-        │
-   ┌────┴────┐
-   │         │
-   ▼         ▼
-┌──────────────────┐   ┌──────────────────────┐
-│ Misinfo          │   │ Threat Investigator   │
-│ Investigator     │   │ (12 async tasks)      │
-│ (5-layer check)  │   │ VT · WHOIS · DNS      │
-│                  │   │ AbuseIPDB · OTX · SSL │
-└────────┬─────────┘   └──────────┬───────────┘
-         │                        │
-         └──────────┬─────────────┘
-                    │
-                    ▼
-         ┌──────────────────┐
-         │ Tactic Analyser  │  6 manipulation patterns
-         └────────┬─────────┘
-                  │
-                  ▼
-         ┌──────────────────┐
-         │    Narrator      │  Persona-specific output cards
-         └────────┬─────────┘
-                  │
-        ┌─────────┼──────────┐
-        ▼         ▼          ▼
-   Citizen     Cyber     Researcher
-    Card        Card       Card
-```
-
----
-
-## Agent System
-
-Lumina Shield is built around **9 specialized agents** that operate in a coordinated pipeline:
-
-### 1. `Translator`
-
-Detects language, transliterates non-Latin scripts to normalized English, and extracts structured artifacts (URLs, IPs, phone numbers, emails) from raw message text.
-
-### 2. `Decomposer`
-
-Uses Gemini with structured JSON prompts to break a viral message into:
-
-- **Claims** — Categorized as factual, statistical, identity, policy, or crisis
-- **CTAs** — Links, phone numbers, download instructions
-- **Metadata** — Named entities, dates, locations, monetary amounts
-
-### 3. `Misinfo Investigator`
-
-Five-layer verification engine:
-
-1. **Whitelist** — Direct match against a curated list of trusted global sources
-2. **Structural red-flags** — Government/brand keyword spoofing, free TLD abuse (`.xyz`, `.tk`, `.ml`)
-3. **Similarity scoring** — Levenshtein distance against trusted domains
-4. **Domain age** — WHOIS creation date; domains < 30 days old flagged
-5. **LLM fallback** — Gemini knowledge-grounded web search with Groq structuring
-
-### 4. `Threat Investigator`
-
-Runs **12 concurrent async enrichment tasks** on every IOC extracted:
-
-- VirusTotal scan, AbuseIPDB score, AlienVault OTX pulses
-- WHOIS registration data, passive DNS history (CIRCL PDNS)
-- SSL/TLS certificate chain, HTTP response headers
-- Geolocation + ASN (BGPView), Shodan open ports & CVEs
-- PhishTank lookup, URLhaus check, URLScan live scan
-- Certificate transparency subdomains (crt.sh)
-
-### 5. `Tactic Analyser`
-
-Identifies psychological manipulation patterns in message text:
-
-| Tactic              | Example Pattern                                                    |
-| ------------------- | ------------------------------------------------------------------ |
-| `URGENCY`           | "Act within 24 hours or lose your account"                         |
-| `FEAR`              | "Your account will be blocked"                                     |
-| `FAKE_AUTHORITY`    | Impersonating government agencies, officials, or well-known brands |
-| `SUPPRESSION`       | "Don't tell anyone, limited seats"                                 |
-| `RELIGIOUS_FRAMING` | Exploiting religious or cultural sentiment to encourage sharing    |
-| `SOCIAL_PROOF`      | "Thousands have already registered"                                |
-
-### 6. `Narrator`
-
-Transforms raw analysis into **persona-appropriate output cards**:
-
-- **Citizen Card** — Plain-language verdict, WhatsApp reply template, action guide
-- **Cyber Card** — Risk score (0–10), severity rating, IOC summary table
-- **Researcher Card** — Domain genealogy graph, campaign fingerprint, confidence reasoning
-
-### 7. `Cartographer`
-
-Builds an interactive **domain genealogy graph** using Pyvis/NetworkX:
-
-- DNS records: A, AAAA, MX, NS, TXT, CNAME
-- Certificate transparency subdomain enumeration
-- Registrar, creation date, country node
-- Typosquatting neighbor detection
-
-### 8. `Searcher`
-
-Two-pass web verification:
-
-1. **Gemini** performs grounded web searches and returns source metadata
-2. **Groq (Llama)** structures results into a JSON verdict with confidence score
-
-### 9. `Email Phishing Agent`
-
-LLM + RAG pipeline for email phishing analysis. See [Email Phishing Scanner](#email-phishing-scanner) for full details.
-
-- Builds a **TF-IDF index** (20,000 features, bigrams, sublinear TF) over 18,650 labeled emails at startup
-- `classify_email` — RAG retrieval + Groq LLM classification
-- `analyse_phishing_dna` — Campaign archetype + psychological tactics
-- `analyse_email_forensics` — Header/link heuristics + LLM assessment
-- `generate_safety_report` — Personalised action guide + shareable warning
-
----
-
-## Threat Intelligence Integrations
-
-### Paid / API-Keyed
-
-| Service                  | Data Provided                                         |
-| ------------------------ | ----------------------------------------------------- |
-| **VirusTotal**           | URL/domain/hash scanning, vendor detections, category |
-| **AbuseIPDB**            | IP abuse confidence score, country, ISP, reports      |
-| **AlienVault OTX**       | Threat intelligence pulses, malware families          |
-| **URLScan.io**           | Live site screenshot, DOM snapshot, verdict           |
-| **Google Safe Browsing** | Malware / phishing classification                     |
-| **Shodan**               | Open ports, banners, CVE references                   |
-
-### Free / No Auth Required
-
-| Service                  | Data Provided                                       |
-| ------------------------ | --------------------------------------------------- |
-| **WHOIS**                | Domain registrar, creation/expiry dates, registrant |
-| **dnspython**            | A, AAAA, MX, NS, TXT, CNAME, SOA records            |
-| **crt.sh**               | Certificate transparency subdomain discovery        |
-| **ThreatFox** (abuse.ch) | IOC database — malware C2s, botnet infrastructure   |
-| **URLhaus** (abuse.ch)   | Malware distribution URLs                           |
-| **PhishTank**            | Crowdsourced phishing URL list                      |
-| **ip-api.com**           | IP geolocation, ASN, org (45 req/min)               |
-| **CIRCL PDNS**           | Passive DNS history                                 |
-| **BGPView**              | ASN info, IP prefix, upstream peers                 |
-| **HackerTarget**         | Reverse IP lookup                                   |
-
----
-
-## Verdict System
-
-### Final Verdicts (User-Facing)
-
-| Verdict          | Meaning                                                       |
-| ---------------- | ------------------------------------------------------------- |
-| ✅ `TRUE`        | Claim is accurate and safe to share                           |
-| ❌ `FALSE`       | Completely fabricated content                                 |
-| 🚫 `FAKE`        | Fraudulent / scam website                                     |
-| ⚠️ `SCAM`        | Real scheme name + fake official link (credential harvesting) |
-| 🔶 `MANIPULATED` | True facts wrapped in deceptive framing                       |
-| 🔀 `MIXTURE`     | Mix of accurate and false claims                              |
-
-### Risk Score
-
-A composite score (0–10) derived from:
-
-- Structural URL red-flags
-- Domain registration age
-- VirusTotal vendor detections
-- AbuseIPDB confidence score
-- Similarity to known-trusted domains
-
-| Score | Severity    |
-| ----- | ----------- |
-| 0–2   | 🟢 LOW      |
-| 3–5   | 🟡 MEDIUM   |
-| 6–7   | 🔴 HIGH     |
-| 8–10  | 🔴 CRITICAL |
-
----
-
-## Getting Started
-
-### Prerequisites
-
-- Python 3.10 or higher
-- A **Groq API key** (primary LLM — free tier, no quota issues)
-- A **Google Gemini API key** (fallback LLM + web search grounding)
-- Optional API keys for enhanced threat intelligence (see [Environment Variables](#environment-variables))
-
-### Installation
-
-```bash
-# 1. Clone the repository
-git clone https://github.com/your-username/lumina-shield.git
-cd lumina-shield
-
-# 2. Create and activate a virtual environment
-python -m venv venv
-
-# Windows
-venv\Scripts\activate
-
-# macOS / Linux
-source venv/bin/activate
-
-# 3. Install dependencies
-pip install -r requirements.txt
-```
-
-### Environment Variables
-
-Create a `.env` file in the root directory. A minimal setup requires only the first two keys:
-
-```env
-# ── Required ──────────────────────────────────────────────────────────────────
-GROQ_API_KEY=your_groq_api_key          # Primary LLM (llama-3.3-70b-versatile)
-GEMINI_API_KEY=your_google_gemini_api_key  # Fallback LLM + web search grounding
-
-# ── Threat Intelligence (optional but recommended) ────────────────────────────
-VIRUSTOTAL_API_KEYS=["your_vt_key_1", "your_vt_key_2"]
-ABUSEIPDB_API_KEY=your_abuseipdb_key
-ALIENVAULT_OTX_API_KEYS=["your_otx_key"]
-URLSCAN_API_KEY=your_urlscan_key
-SAFE_BROWSING_API_KEY=your_google_safe_browsing_key
-SHODAN_API_KEY=your_shodan_key
-
-# ── Feature Flags (optional) ──────────────────────────────────────────────────
-ENABLE_VIRUSTOTAL=true
-ENABLE_WHOIS=true
-ENABLE_ABUSEIPDB=true
-ENABLE_ALIENVAULT_OTX=true
-LOG_LEVEL=INFO
-```
-
-> **Note:** Multiple API keys can be provided as JSON arrays for automatic rotation to handle rate limits.
-
-### Running the App
-
-```bash
-streamlit run app.py
-```
-
-The app will be available at `http://localhost:8501` by default.
-
----
-
-## Project Structure
-
-```
-lumina-shield/
-│
-├── app.py                        # Streamlit application entry point
-├── gemini_test.py                # Standalone Gemini search testing
-├── requirements.txt
-│
-├── agents/                       # 9 specialized AI agents
-│   ├── translator.py             # Language detection & IOC extraction
-│   ├── decomposer.py             # Claim + CTA decomposition
-│   ├── misinfo_investigator.py   # 5-layer fact-checking engine
-│   ├── threat_investigator.py    # Async IOC enrichment (12 tasks)
-│   ├── tactic_analyser.py        # Manipulation pattern detection
-│   ├── narrator.py               # Persona-specific output generation
-│   ├── cartographer.py           # Domain genealogy graph
-│   ├── searcher.py               # Web search + LLM structuring
-│   └── email_phishing_agent.py   # LLM + RAG email phishing scanner (4 features)
-│
-├── utils/
-│   ├── api_clients.py            # HTTP client wrappers
-│   ├── cache.py                  # In-memory cache utilities
-│   ├── disk_cache.py             # Persistent namespace-based cache
-│   └── report_generator.py       # PDF report + PNG verdict card generation
-│
-├── data/
-│   ├── db.py                     # SQLite database schema & operations
-│   ├── source_whitelist.json     # Curated trusted global source list
-│   └── email_csv/
-│       └── Phishing_Email.csv    # 18,650 labeled emails (RAG training corpus)
-│
-├── lib/                          # Bundled frontend libraries
-│   ├── vis-9.1.2/                # vis-network (graph visualization)
-│   ├── tom-select/               # Tom Select (dropdown UI)
-│   └── bindings/
-│       └── utils.js
-│
-└── scripts/                      # Developer utility scripts
-    ├── fix_prompt.py
-    ├── scratch_dns.py
-    └── write_searcher.py
-```
-
----
-
-## Persona Modes
-
-Lumina Shield generates different output views depending on the user's role:
-
-| Persona        | Target Audience         | Output                                                                                     |
-| -------------- | ----------------------- | ------------------------------------------------------------------------------------------ |
-| **Citizen**    | General public          | Plain-language verdict, emoji indicators, WhatsApp-ready reply, step-by-step action guide  |
-| **Cyber**      | Security analysts       | Risk score (0–10), severity badge, full IOC table, flagged engines, WHOIS/SSL details      |
-| **Researcher** | Journalists / academics | Domain genealogy graph, campaign archetype, confidence range, source breakdown, PDF report |
-
----
-
-## Community Features
-
-- **Community Feed** — Anonymized verdict snippets shared across users, deduplicated by content hash
-- **Upvote System** — Community validation of verdicts
-- **Annotations** — Tag and annotate URLs/domains with researcher notes
-- **Heatmap** — Folium-based geographic map showing misinformation density by city and category
-- **Trending Campaigns** — Automatically surfaces recurring domains and claim patterns
-
----
-
-## Tech Stack
-
-| Category                | Technology                              |
-| ----------------------- | --------------------------------------- |
-| **UI Framework**        | Streamlit 1.29.0                        |
-| **Primary LLM**         | Groq — Llama 3.3 70B Versatile          |
-| **Fallback LLM**        | Google Gemini 2.0 Flash                 |
-| **RAG / ML**            | scikit-learn TF-IDF (20k features)      |
-| **Database**            | SQLite (via Python `sqlite3`)           |
-| **Async Execution**     | Python `asyncio` + `concurrent.futures` |
-| **Graph Visualization** | NetworkX + Pyvis + vis-network.js       |
-| **Map Visualization**   | Folium                                  |
-| **Data Visualization**  | Plotly                                  |
-| **PDF Generation**      | ReportLab                               |
-| **Image Generation**    | Pillow (PIL)                            |
-| **QR Codes**            | qrcode                                  |
-| **Web Scraping**        | requests + BeautifulSoup4               |
-| **DNS Resolution**      | dnspython                               |
-| **Text Processing**     | regex, textwrap                         |
-| **Input Validation**    | validators                              |
-| **Email Training Data** | 18,650 labeled phishing/safe emails     |
-
----
-
-## Contributing
-
-Contributions are welcome. Please open an issue first to discuss significant changes.
-
-1. Fork the repository
-2. Create a feature branch: `git checkout -b feature/your-feature`
-3. Commit your changes: `git commit -m "feat: add your feature"`
-4. Push and open a Pull Request
-
----
-
-<div align="center">
-
-**Lumina Shield** © 2026 · AI-Powered Misinformation Defense  
-Built to protect communities from digital deception.
+**Lumina Shield** © 2026 · AI-Powered Misinformation Defense<br/>Built to protect communities from digital deception.
 
 </div>
